@@ -1,0 +1,2 @@
+k,chunk_size,overlap,n_questions,n_answerable,hit_at_k,recall_at_k,mrr,avg_latency_s,correct_refusal_pct,errors
+4,600,100,18,13,0.9230769230769231,0.9230769230769231,0.8846153846153846,8.019,100.0,0

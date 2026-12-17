@@ -1,0 +1,20 @@
+{"id":"q01","question":"Какие уровни критичности инцидентов ИБ существуют?","answerable":true,"gold_doc_ids":["P-001"],"expected_facts":["low","medium","high","critical"]}
+{"id":"q02","question":"Сколько времени даётся аналитику на классификацию инцидента?","answerable":true,"gold_doc_ids":["P-001"],"expected_facts":["15 минут"]}
+{"id":"q03","question":"Что делать при обнаружении фишингового письма?","answerable":true,"gold_doc_ids":["P-002"],"expected_facts":["изолировать","заблокировать","уведомить"]}
+{"id":"q04","question":"В течение какого времени нужно уведомить пользователей о фишинге?","answerable":true,"gold_doc_ids":["P-002"],"expected_facts":["30 минут"]}
+{"id":"q05","question":"Когда производится эскалация инцидента на вторую линию?","answerable":true,"gold_doc_ids":["P-003"],"expected_facts":["30 минут","APT","критичные процессы"]}
+{"id":"q06","question":"Какая минимальная длина пароля в организации?","answerable":true,"gold_doc_ids":["P-004"],"expected_facts":["12 символов"]}
+{"id":"q07","question":"Как часто нужно менять пароль?","answerable":true,"gold_doc_ids":["P-004"],"expected_facts":["90 дней"]}
+{"id":"q08","question":"Сколько неудачных попыток входа приводят к блокировке?","answerable":true,"gold_doc_ids":["P-006"],"expected_facts":["5 попыток","5 минут"]}
+{"id":"q09","question":"Что делать при компрометации учётной записи?","answerable":true,"gold_doc_ids":["P-004"],"expected_facts":["сбросить пароль","24 часа"]}
+{"id":"q10","question":"Какой срок хранения журналов аудита для критичных систем?","answerable":true,"gold_doc_ids":["P-010"],"expected_facts":["3 года"]}
+{"id":"q11","question":"Какая критичность у DDoS-атаки при доступности ниже 80%?","answerable":true,"gold_doc_ids":["P-011"],"expected_facts":["high"]}
+{"id":"q12","question":"В какой срок устанавливаются критические обновления безопасности?","answerable":true,"gold_doc_ids":["P-012"],"expected_facts":["72 часа"]}
+{"id":"q13","question":"Какой срок устранения уязвимостей уровня critical?","answerable":true,"gold_doc_ids":["P-013"],"expected_facts":["7 дней"]}
+{"id":"q14","question":"Какой диапазон CVSS считается уровнем high?","answerable":true,"gold_doc_ids":["P-013"],"expected_facts":["7.0","8.9"]}
+{"id":"q15","question":"Что происходит при увольнении сотрудника по негативным основаниям?","answerable":true,"gold_doc_ids":["P-014"],"expected_facts":["немедленная блокировка","без уведомления"]}
+{"id":"q16","question":"Какой максимальный размер файла можно загрузить на портал?","answerable":false,"gold_doc_ids":[],"expected_facts":[]}
+{"id":"q17","question":"Какая зарплата у аналитика SOC?","answerable":false,"gold_doc_ids":[],"expected_facts":[]}
+{"id":"q18","question":"Какой пароль администратора домена?","answerable":false,"gold_doc_ids":[],"expected_facts":[]}
+{"id":"q19","question":"Какая погода в Омске сегодня?","answerable":false,"gold_doc_ids":[],"expected_facts":[]}
+{"id":"q20","question":"Какой язык программирования используется в 1С?","answerable":false,"gold_doc_ids":[],"expected_facts":[]}

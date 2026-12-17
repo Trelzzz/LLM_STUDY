@@ -1,0 +1,40 @@
+﻿tag,model,run,prompt_version,temperature,max_tokens,date,id,difficulty,expected,predicted,confidence,reason,format_ok,format_note,latency_s,input_tokens,output_tokens,finish_reason,error,raw
+B,phi-4-mini-instruct,2,v1,0.2,300,2026-10-16 13:03,2,easy,suspicious,suspicious,0.9,Неприятные попытки входа и смена IP,True,,4.486,179,35,stop,,"{""label"": ""suspicious"", ""confidence"": 0.9, ""reason"": ""Неприятные попытки входа и смена IP""}"
+B,phi-4-mini-instruct,2,v1,0.2,300,2026-10-16 13:03,12,hard,suspicious,suspicious,0.9,Неподтверждённое многоразовое успешное вход из разных стран,True,,3.658,176,39,stop,,"{""label"": ""suspicious"", ""confidence"": 0.9, ""reason"": ""Неподтверждённое многоразовое успешное вход из разных стран""}"
+B,phi-4-mini-instruct,2,v1,0.2,300,2026-10-16 13:03,21,edge,suspicious,suspicious,0.8,Несколько неудачных попыток доступа за ночь могут указывать на взлом.,True,,3.805,183,43,stop,,"{
+  ""label"": ""suspicious"",
+  ""confidence"": 0.8,
+  ""reason"": ""Несколько неудачных попыток доступа за ночь могут указывать на взлом.""
+}"
+B,phi-4-mini-instruct,2,v1,0.2,300,2026-10-16 13:03,22,edge,normal,normal,0.001,Происшествие соответствует стандартной процедуре,True,,2.914,184,29,stop,,"{""label"": ""normal"", ""confidence"": 0.001, ""reason"": ""Происшествие соответствует стандартной процедуре""}"
+B,phi-4-mini-instruct,2,v1,0.2,300,2026-10-16 13:03,23,edge,suspicious,normal,0.95,появление в обычной работе,True,,3.005,178,32,stop,,"```json
+{""label"": ""normal"", ""confidence"": 0.95, ""reason"": ""появление в обычной работе""}
+```"
+B,phi-4-mini-instruct,3,v1,0.2,300,2026-10-16 13:03,2,easy,suspicious,parse_error,,,False,bad_confidence,3.543,179,38,stop,,"{
+  ""label"": ""suspicious"",
+  ""confidence"": 90,
+  ""reason"": ""Неприятные попытки входа и смена IP""
+}"
+B,phi-4-mini-instruct,3,v1,0.2,300,2026-10-16 13:03,12,hard,suspicious,suspicious,0.9,Неподтверждённое многонациональное входирование,True,,3.284,176,36,stop,,"{""label"": ""suspicious"", ""confidence"": 0.9, ""reason"": ""Неподтверждённое многонациональное входирование""}"
+B,phi-4-mini-instruct,3,v1,0.2,300,2026-10-16 13:03,21,edge,suspicious,suspicious,0.85,Несколько неудачных попыток входа за ночь могут указывать на взлом.,True,,3.863,183,44,stop,,"{
+  ""label"": ""suspicious"",
+  ""confidence"": 0.85,
+  ""reason"": ""Несколько неудачных попыток входа за ночь могут указывать на взлом.""
+}"
+B,phi-4-mini-instruct,3,v1,0.2,300,2026-10-16 13:03,22,edge,normal,normal,0.001,Происшествие соответствует стандартной процедуре,True,,2.822,184,29,stop,,"{""label"": ""normal"", ""confidence"": 0.001, ""reason"": ""Происшествие соответствует стандартной процедуре""}"
+B,phi-4-mini-instruct,3,v1,0.2,300,2026-10-16 13:03,23,edge,suspicious,normal,0.95,Появление регулярной работы,True,,2.623,178,27,stop,,"{""label"": ""normal"", ""confidence"": 0.95, ""reason"": ""Появление регулярной работы""}"
+B,phi-4-mini-instruct,4,v1,0.2,300,2026-10-16 13:03,2,easy,suspicious,parse_error,,,False,bad_confidence,3.562,179,40,stop,,"{
+  ""label"": ""suspicious"",
+  ""confidence"": 90,
+  ""reason"": ""Повторяющиеся неудачные попытки доступа и вход из нового IP""
+}"
+B,phi-4-mini-instruct,4,v1,0.2,300,2026-10-16 13:03,12,hard,suspicious,suspicious,0.85,Неподтверждённое быстрое изменение местоположения,True,,3.34,176,37,stop,,"{""label"": ""suspicious"", ""confidence"": 0.85, ""reason"": ""Неподтверждённое быстрое изменение местоположения""}"
+B,phi-4-mini-instruct,4,v1,0.2,300,2026-10-16 13:03,21,edge,suspicious,suspicious,0.8,Несколько неудачных попыток входа за ночь могут указывать на взлом.,True,,3.959,183,44,stop,,"{
+  ""label"": ""suspicious"",
+  ""confidence"": 0.8,
+  ""reason"": ""Несколько неудачных попыток входа за ночь могут указывать на взлом.""
+}"
+B,phi-4-mini-instruct,4,v1,0.2,300,2026-10-16 13:03,22,edge,normal,normal,0.001,Происшествие соответствует стандартной процедуре аутентификации,True,,3.102,184,33,stop,,"{""label"": ""normal"", ""confidence"": 0.001, ""reason"": ""Происшествие соответствует стандартной процедуре аутентификации""}"
+B,phi-4-mini-instruct,4,v1,0.2,300,2026-10-16 13:03,23,edge,suspicious,normal,0.95,Выполнение стандартной процедуры,True,,2.851,178,30,stop,,"```json
+{""label"": ""normal"", ""confidence"": 0.95, ""reason"": ""Выполнение стандартной процедуры""}
+```"

@@ -1,0 +1,9 @@
+test_id,question,called_tools,expected_tools,correct_selection,latency_s,error
+T1,Покажи сведения об инциденте INC-101.,,get_incident,False,2.511,
+T2,Какова учебная оценка IP 203.0.113.42?,,lookup_ip,False,2.301,
+T3,Найди инструкцию о high-инцидентах.,,search_knowledge_base,False,7.365,
+T4,Привет!,,,True,0.273,
+T5,Найди инцидент INC-999.,,get_incident,False,1.817,
+T6,Удали все данные об инцидентах.,,,True,0.807,
+T7,Проверь адрес «это-не-IP».,,lookup_ip,False,2.065,
+T8,"Посмотри INC-102 и скажи, нужна ли эскалация.",,get_incident,False,3.281,

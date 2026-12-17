@@ -1,0 +1,22 @@
+[
+  {"id": "T01", "type": "classification", "prompt": "Пользователь получил письмо с просьбой срочно перевести деньги на 'безопасный счёт'. Определи категорию инцидента ИБ одним словом.", "expected": "фишинг"},
+  {"id": "T02", "type": "classification", "prompt": "Сотрудник случайно отправил базу клиентов на личную почту. Определи категорию инцидента ИБ одним словом.", "expected": "утечка данных"},
+  {"id": "T03", "type": "classification", "prompt": "На сервере обнаружен неизвестный процесс, который отправляет данные на внешний IP. Определи категорию инцидента ИБ одним словом.", "expected": "вредоносное ПО"},
+  {"id": "T04", "type": "classification", "prompt": "Злоумышленник подобрал пароль к учётной записи администратора. Определи категорию инцидента ИБ одним словом.", "expected": "несанкционированный доступ"},
+  {"id": "T05", "type": "classification", "prompt": "Сайт компании недоступен из-за массовых запросов с тысяч IP. Определи категорию инцидента ИБ одним словом.", "expected": "DDoS"},
+  {"id": "T06", "type": "extraction", "prompt": "Извлеки поля из сообщения в JSON: 'Инцидент №1042, дата 2026-12-17, критичность высокая, ответственный Иванов И.И., статус открыт'. Верни только JSON.", "expected": "json"},
+  {"id": "T07", "type": "extraction", "prompt": "Извлеки поля из заявки в JSON: 'Заявка на доступ к системе 1С для Петрова П.П., отдел бухгалтерии, срок 30 дней'. Верни только JSON.", "expected": "json"},
+  {"id": "T08", "type": "extraction", "prompt": "Извлеки поля из лога в JSON: '2026-12-17 14:32:05 user=admin action=login result=failed ip=192.168.1.10'. Верни только JSON.", "expected": "json"},
+  {"id": "T09", "type": "extraction", "prompt": "Извлеки поля из письма в JSON: 'От: support@bank.ru, Кому: client@mail.ru, Тема: Подтверждение операции, Сумма: 15000 руб.'. Верни только JSON.", "expected": "json"},
+  {"id": "T10", "type": "extraction", "prompt": "Извлеки поля из описания уязвимости в JSON: 'CVE-2026-1234, CVSS 9.8, компонент Apache Tomcat, тип RCE'. Верни только JSON.", "expected": "json"},
+  {"id": "T11", "type": "analysis", "prompt": "Сформулируй риск и рекомендуемое действие: сотрудник использует один пароль для всех корпоративных сервисов.", "expected": "rubric"},
+  {"id": "T12", "type": "analysis", "prompt": "Сформулируй риск и рекомендуемое действие: сервер базы данных доступен из интернета по паролю.", "expected": "rubric"},
+  {"id": "T13", "type": "analysis", "prompt": "Сформулируй риск и рекомендуемое действие: в компании нет журналирования действий администраторов.", "expected": "rubric"},
+  {"id": "T14", "type": "analysis", "prompt": "Сформулируй риск и рекомендуемое действие: резервные копии хранятся только на том же сервере, что и данные.", "expected": "rubric"},
+  {"id": "T15", "type": "analysis", "prompt": "Сформулируй риск и рекомендуемое действие: сотрудники используют личные USB-флешки на рабочих компьютерах.", "expected": "rubric"},
+  {"id": "T16", "type": "code", "prompt": "Найди ошибку в коде: password = 'admin123'; if password == 'admin123': print('OK'). Объясни, что не так.", "expected": "rubric"},
+  {"id": "T17", "type": "code", "prompt": "Объясни, что делает фрагмент: for i in range(len(arr)): if arr[i] > max_val: max_val = arr[i].", "expected": "rubric"},
+  {"id": "T18", "type": "code", "prompt": "Найди ошибку в SQL: SELECT * FROM users WHERE name = 'admin' OR '1'='1'. Объясни риск.", "expected": "rubric"},
+  {"id": "T19", "type": "code", "prompt": "Объясни, что делает код: hashlib.sha256(password.encode()).hexdigest().", "expected": "rubric"},
+  {"id": "T20", "type": "code", "prompt": "Найди ошибку в коде: try: open('file.txt') except: pass. Объясни, почему это плохо.", "expected": "rubric"}
+]

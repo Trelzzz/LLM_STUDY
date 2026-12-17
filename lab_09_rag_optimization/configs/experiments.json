@@ -1,0 +1,82 @@
+{
+  "experiments": [
+    {
+      "id": "base",
+      "name": "Базовая конфигурация (ЛР8)",
+      "chunk_size": 600,
+      "overlap": 100,
+      "k": 4,
+      "mode": "dense",
+      "comment": "Стартовая точка из ЛР8"
+    },
+    {
+      "id": "chunk_300",
+      "name": "Малый фрагмент 300 символов",
+      "chunk_size": 300,
+      "overlap": 100,
+      "k": 4,
+      "mode": "dense",
+      "comment": "Шаг 3: меньше фрагмент → больше детализация, но риск потери контекста"
+    },
+    {
+      "id": "chunk_1200",
+      "name": "Большой фрагмент 1200 символов",
+      "chunk_size": 1200,
+      "overlap": 100,
+      "k": 4,
+      "mode": "dense",
+      "comment": "Шаг 3: больше фрагмент → больше контекста, но больше шума"
+    },
+    {
+      "id": "overlap_0",
+      "name": "Без перекрытия",
+      "chunk_size": 600,
+      "overlap": 0,
+      "k": 4,
+      "mode": "dense",
+      "comment": "Шаг 4: нет дублей на границах, но риск потери фактов"
+    },
+    {
+      "id": "overlap_200",
+      "name": "Перекрытие 200 символов",
+      "chunk_size": 600,
+      "overlap": 200,
+      "k": 4,
+      "mode": "dense",
+      "comment": "Шаг 4: больше дублей, но факты на границах сохраняются"
+    },
+    {
+      "id": "k_2",
+      "name": "top-k = 2",
+      "chunk_size": 600,
+      "overlap": 100,
+      "k": 2,
+      "mode": "dense",
+      "comment": "Шаг 5: минимум контекста, выше риск пропуска"
+    },
+    {
+      "id": "k_8",
+      "name": "top-k = 8",
+      "chunk_size": 600,
+      "overlap": 100,
+      "k": 8,
+      "mode": "dense",
+      "comment": "Шаг 5: больше контекста, но больше шума и задержки"
+    },
+    {
+      "id": "hybrid",
+      "name": "Гибридный поиск (RRF)",
+      "chunk_size": 600,
+      "overlap": 100,
+      "k": 4,
+      "mode": "hybrid",
+      "comment": "Шаг 6: объединение dense и lexical через RRF, c=60"
+    }
+  ],
+  "fixed_parameters": {
+    "embedding_model": "sentence-transformers/paraphrase-multilingual-MiniLM-L12-v2",
+    "rrf_constant": 60,
+    "tfidf_analyzer": "char",
+    "tfidf_ngram_range": [3, 5]
+  }
+}

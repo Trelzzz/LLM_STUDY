@@ -1,0 +1,236 @@
+experiment,method,query_id,query,top1,top3,first_relevant_rank,latency_ms
+main,tfidf,q01,"что делать, если украли пароль",d20,d20 d01 d04,2,0.599
+main,tfidf,q02,"как проверить, что бэкап работает",d20,d20 d01 d03,4,0.586
+main,tfidf,q03,что происходит с доступом при увольнении,d20,d20 d01 d12,,0.579
+main,tfidf,q04,требования к длине пароля,d04,d04 d15 d30,1,0.611
+main,tfidf,q05,кнопка для сообщения о фишинге,d06,d06 d34 d37,1,0.768
+main,tfidf,q06,как часто ставить патчи на серверы,d07,d07 d02 d21,1,0.698
+main,tfidf,q07,сколько времени хранить логи,d11,d11 d01 d03,9,0.660
+main,tfidf,q08,как защитить данные при передаче по интернету,d12,d12 d32 d01,4,0.640
+main,tfidf,q09,действия при заражении вирусом,d36,d36 d01 d12,3,0.611
+main,tfidf,q10,как организовать работу из дома,d29,d29 d33 d27,,0.681
+main,tfidf,q11,двухфакторная аутентификация,d01,d01 d02 d03,3,0.760
+main,tfidf,q12,правило 3-2-1,d10,d10 d01 d03,1,0.662
+main,tfidf,q13,в какой срок реагировать на серьёзный инцидент,d25,d25 d30 d11,1,0.599
+main,tfidf,q14,где хранить ключи API и пароли сервисов,d24,d24 d32 d09,1,0.652
+main,tfidf,q15,потерял рабочий телефон,d01,d01 d02 d03,,0.569
+main,tfidf,q16,кто может зайти в серверную,d14,d14 d39 d37,1,0.574
+main,tfidf,q17,блокировка неактивных учётных записей,d24,d24 d28 d01,,0.594
+main,tfidf,q18,уничтожение старых жёстких дисков,d01,d01 d02 d03,,0.619
+main,tfidf,q19,резервное копирование данных,d13,d13 d34 d39,5,0.579
+chunks-A,tfidf,lq01,как часто пересматривать права доступа,L1#1,L1#1 L1#4 L4#3,8,0.556
+chunks-A,tfidf,lq02,какая минимальная длина пароля,L1#5,L1#5 L1#0 L1#2,1,0.533
+chunks-A,tfidf,lq03,когда блокировать учётную запись уволенного,L1#4,L1#4 L1#0 L1#2,1,0.558
+chunks-A,tfidf,lq04,чем админские учётные записи отличаются от обычных,L2#2,L2#2 L1#2 L3#2,2,0.588
+chunks-A,tfidf,lq05,в какие сроки уведомить о утечке персональных данных,L2#4,L2#4 L3#0 L4#0,1,0.547
+chunks-A,tfidf,lq06,почему заражённый компьютер нельзя выключать,L1#0,L1#0 L1#1 L1#2,9,0.558
+chunks-A,tfidf,lq07,через сколько дней после инцидента проводится разбор,L2#4,L2#4 L2#1 L3#1,1,0.609
+chunks-A,tfidf,lq08,сколько хранятся ежедневные бэкапы,L3#2,L3#2 L3#1 L2#3,1,0.529
+chunks-A,tfidf,lq09,как часто проверяют восстановление из копий,L3#1,L3#1 L3#3 L4#4,2,0.575
+chunks-A,tfidf,lq10,где хранятся ключи шифрования копий,L3#3,L3#3 L3#1 L3#2,1,0.863
+chunks-A,tfidf,lq11,за сколько дней нужно устранить критичную уязвимость,L3#4,L3#4 L1#0 L3#1,4,0.649
+chunks-A,tfidf,lq12,как определяется приоритет уязвимости,L4#2,L4#2 L2#1 L4#1,1,0.689
+chunks-A,tfidf,lq13,как проверяют обновления перед установкой на боевые серверы,L4#4,L4#4 L4#5 L3#0,1,0.553
+chunks-A,tfidf,lq14,как часто сканируют сеть,L1#0,L1#0 L1#1 L1#2,,0.600
+chunks-B,tfidf,lq01,как часто пересматривать права доступа,L1#0,L1#0 L1#1 L4#1,2,0.648
+chunks-B,tfidf,lq02,какая минимальная длина пароля,L1#2,L1#2 L1#1 L1#0,1,0.690
+chunks-B,tfidf,lq03,когда блокировать учётную запись уволенного,L1#1,L1#1 L1#0 L1#2,1,0.619
+chunks-B,tfidf,lq04,чем админские учётные записи отличаются от обычных,L2#0,L2#0 L1#0 L3#1,2,0.632
+chunks-B,tfidf,lq05,в какие сроки уведомить о утечке персональных данных,L3#0,L3#0 L2#1 L4#0,2,0.564
+chunks-B,tfidf,lq06,почему заражённый компьютер нельзя выключать,L1#0,L1#0 L1#1 L1#2,4,0.527
+chunks-B,tfidf,lq07,через сколько дней после инцидента проводится разбор,L2#1,L2#1 L2#0 L4#1,1,0.552
+chunks-B,tfidf,lq08,сколько хранятся ежедневные бэкапы,L3#0,L3#0 L2#1 L3#1,1,0.537
+chunks-B,tfidf,lq09,как часто проверяют восстановление из копий,L3#0,L3#0 L4#1 L3#1,3,0.557
+chunks-B,tfidf,lq10,где хранятся ключи шифрования копий,L3#1,L3#1 L3#0 L1#1,1,0.593
+chunks-B,tfidf,lq11,за сколько дней нужно устранить критичную уязвимость,L3#1,L3#1 L1#0 L4#1,3,0.527
+chunks-B,tfidf,lq12,как определяется приоритет уязвимости,L4#0,L4#0 L4#1 L2#0,1,0.572
+chunks-B,tfidf,lq13,как проверяют обновления перед установкой на боевые серверы,L4#1,L4#1 L3#0 L3#1,1,0.635
+chunks-B,tfidf,lq14,как часто сканируют сеть,L1#0,L1#0 L1#1 L1#2,8,0.547
+main,lsa-word,q01,"что делать, если украли пароль",d04,d04 d01 d20,2,0.840
+main,lsa-word,q02,"как проверить, что бэкап работает",d20,d20 d40 d33,,0.734
+main,lsa-word,q03,что происходит с доступом при увольнении,d20,d20 d12 d40,,0.769
+main,lsa-word,q04,требования к длине пароля,d08,d08 d23 d04,3,0.753
+main,lsa-word,q05,кнопка для сообщения о фишинге,d06,d06 d37 d34,1,0.713
+main,lsa-word,q06,как часто ставить патчи на серверы,d07,d07 d19 d02,1,0.852
+main,lsa-word,q07,сколько времени хранить логи,d11,d11 d14 d18,,0.716
+main,lsa-word,q08,как защитить данные при передаче по интернету,d12,d12 d32 d01,5,0.783
+main,lsa-word,q09,действия при заражении вирусом,d01,d01 d12 d36,2,0.855
+main,lsa-word,q10,как организовать работу из дома,d29,d29 d33 d10,,0.801
+main,lsa-word,q11,двухфакторная аутентификация,d01,d01 d02 d03,3,0.764
+main,lsa-word,q12,правило 3-2-1,d10,d10 d02 d32,1,0.849
+main,lsa-word,q13,в какой срок реагировать на серьёзный инцидент,d25,d25 d30 d11,1,0.698
+main,lsa-word,q14,где хранить ключи API и пароли сервисов,d24,d24 d32 d38,1,0.911
+main,lsa-word,q15,потерял рабочий телефон,d01,d01 d02 d03,,0.722
+main,lsa-word,q16,кто может зайти в серверную,d39,d39 d14 d24,2,0.785
+main,lsa-word,q17,блокировка неактивных учётных записей,d24,d24 d28 d38,,0.742
+main,lsa-word,q18,уничтожение старых жёстких дисков,d01,d01 d02 d03,,0.834
+main,lsa-word,q19,резервное копирование данных,d13,d13 d36 d39,5,0.862
+chunks-A,lsa-word,lq01,как часто пересматривать права доступа,L3#2,L3#2 L1#4 L3#3,,0.723
+chunks-A,lsa-word,lq02,какая минимальная длина пароля,L1#5,L1#5 L1#4 L3#3,1,0.800
+chunks-A,lsa-word,lq03,когда блокировать учётную запись уволенного,L1#4,L1#4 L1#5 L2#5,1,0.748
+chunks-A,lsa-word,lq04,чем админские учётные записи отличаются от обычных,L2#2,L2#2 L1#2 L3#2,2,0.825
+chunks-A,lsa-word,lq05,в какие сроки уведомить о утечке персональных данных,L2#4,L2#4 L3#0 L3#4,1,0.905
+chunks-A,lsa-word,lq06,почему заражённый компьютер нельзя выключать,L1#0,L1#0 L1#1 L1#2,9,0.756
+chunks-A,lsa-word,lq07,через сколько дней после инцидента проводится разбор,L2#4,L2#4 L2#2 L4#3,1,0.782
+chunks-A,lsa-word,lq08,сколько хранятся ежедневные бэкапы,L3#1,L3#1 L3#2 L3#3,1,0.983
+chunks-A,lsa-word,lq09,как часто проверяют восстановление из копий,L3#2,L3#2 L3#3 L3#1,2,0.996
+chunks-A,lsa-word,lq10,где хранятся ключи шифрования копий,L3#3,L3#3 L3#2 L3#1,1,0.835
+chunks-A,lsa-word,lq11,за сколько дней нужно устранить критичную уязвимость,L3#4,L3#4 L4#3 L3#0,2,0.782
+chunks-A,lsa-word,lq12,как определяется приоритет уязвимости,L4#2,L4#2 L4#1 L4#3,1,0.819
+chunks-A,lsa-word,lq13,как проверяют обновления перед установкой на боевые серверы,L4#4,L4#4 L4#5 L3#3,1,0.783
+chunks-A,lsa-word,lq14,как часто сканируют сеть,L1#0,L1#0 L1#1 L1#2,,0.845
+chunks-B,lsa-word,lq01,как часто пересматривать права доступа,L1#0,L1#0 L1#1 L1#2,2,0.915
+chunks-B,lsa-word,lq02,какая минимальная длина пароля,L1#2,L1#2 L1#1 L1#0,1,0.806
+chunks-B,lsa-word,lq03,когда блокировать учётную запись уволенного,L1#1,L1#1 L1#2 L1#0,1,0.769
+chunks-B,lsa-word,lq04,чем админские учётные записи отличаются от обычных,L2#0,L2#0 L2#1 L1#0,3,0.756
+chunks-B,lsa-word,lq05,в какие сроки уведомить о утечке персональных данных,L3#1,L3#1 L2#1 L3#0,2,0.767
+chunks-B,lsa-word,lq06,почему заражённый компьютер нельзя выключать,L1#0,L1#0 L1#1 L1#2,4,0.813
+chunks-B,lsa-word,lq07,через сколько дней после инцидента проводится разбор,L2#1,L2#1 L2#0 L4#0,1,0.727
+chunks-B,lsa-word,lq08,сколько хранятся ежедневные бэкапы,L3#0,L3#0 L3#1 L2#1,1,0.777
+chunks-B,lsa-word,lq09,как часто проверяют восстановление из копий,L3#0,L3#0 L3#1 L4#1,2,0.695
+chunks-B,lsa-word,lq10,где хранятся ключи шифрования копий,L3#1,L3#1 L3#0 L1#0,1,0.831
+chunks-B,lsa-word,lq11,за сколько дней нужно устранить критичную уязвимость,L3#0,L3#0 L3#1 L1#0,6,0.813
+chunks-B,lsa-word,lq12,как определяется приоритет уязвимости,L4#0,L4#0 L4#1 L2#1,1,0.888
+chunks-B,lsa-word,lq13,как проверяют обновления перед установкой на боевые серверы,L4#1,L4#1 L4#2 L3#1,1,0.756
+chunks-B,lsa-word,lq14,как часто сканируют сеть,L1#0,L1#0 L1#1 L1#2,8,0.741
+main,lsa-char,q01,"что делать, если украли пароль",d04,d04 d24 d01,3,1.111
+main,lsa-char,q02,"как проверить, что бэкап работает",d35,d35 d29 d15,,1.394
+main,lsa-char,q03,что происходит с доступом при увольнении,d35,d35 d01 d14,6,1.276
+main,lsa-char,q04,требования к длине пароля,d04,d04 d23 d25,1,1.330
+main,lsa-char,q05,кнопка для сообщения о фишинге,d06,d06 d37 d18,1,1.202
+main,lsa-char,q06,как часто ставить патчи на серверы,d40,d40 d07 d24,2,0.983
+main,lsa-char,q07,сколько времени хранить логи,d12,d12 d08 d11,2,1.068
+main,lsa-char,q08,как защитить данные при передаче по интернету,d32,d32 d13 d12,2,1.046
+main,lsa-char,q09,действия при заражении вирусом,d28,d28 d12 d36,2,0.955
+main,lsa-char,q10,как организовать работу из дома,d28,d28 d21 d04,,0.979
+main,lsa-char,q11,двухфакторная аутентификация,d03,d03 d15 d23,1,1.012
+main,lsa-char,q12,правило 3-2-1,d10,d10 d20 d34,1,1.078
+main,lsa-char,q13,в какой срок реагировать на серьёзный инцидент,d25,d25 d26 d11,1,1.225
+main,lsa-char,q14,где хранить ключи API и пароли сервисов,d24,d24 d04 d01,1,1.093
+main,lsa-char,q15,потерял рабочий телефон,d37,d37 d05 d28,1,1.228
+main,lsa-char,q16,кто может зайти в серверную,d40,d40 d14 d07,2,0.909
+main,lsa-char,q17,блокировка неактивных учётных записей,d24,d24 d31 d01,2,0.908
+main,lsa-char,q18,уничтожение старых жёстких дисков,d34,d34 d09 d15,1,0.911
+main,lsa-char,q19,резервное копирование данных,d10,d10 d32 d02,1,0.877
+chunks-A,lsa-char,lq01,как часто пересматривать права доступа,L1#0,L1#0 L3#3 L1#5,10,0.891
+chunks-A,lsa-char,lq02,какая минимальная длина пароля,L1#5,L1#5 L3#3 L1#4,1,1.009
+chunks-A,lsa-char,lq03,когда блокировать учётную запись уволенного,L1#4,L1#4 L2#2 L1#2,1,0.963
+chunks-A,lsa-char,lq04,чем админские учётные записи отличаются от обычных,L1#2,L1#2 L2#2 L1#4,1,1.032
+chunks-A,lsa-char,lq05,в какие сроки уведомить о утечке персональных данных,L2#4,L2#4 L1#4 L2#1,1,0.953
+chunks-A,lsa-char,lq06,почему заражённый компьютер нельзя выключать,L2#2,L2#2 L1#4 L1#5,1,0.911
+chunks-A,lsa-char,lq07,через сколько дней после инцидента проводится разбор,L2#4,L2#4 L2#1 L1#4,1,0.920
+chunks-A,lsa-char,lq08,сколько хранятся ежедневные бэкапы,L3#1,L3#1 L3#2 L3#3,1,0.942
+chunks-A,lsa-char,lq09,как часто проверяют восстановление из копий,L3#4,L3#4 L3#0 L4#4,7,0.915
+chunks-A,lsa-char,lq10,где хранятся ключи шифрования копий,L3#3,L3#3 L3#2 L3#1,1,0.920
+chunks-A,lsa-char,lq11,за сколько дней нужно устранить критичную уязвимость,L4#2,L4#2 L4#1 L4#3,3,0.930
+chunks-A,lsa-char,lq12,как определяется приоритет уязвимости,L4#2,L4#2 L4#1 L2#1,1,1.224
+chunks-A,lsa-char,lq13,как проверяют обновления перед установкой на боевые серверы,L4#4,L4#4 L3#4 L4#5,1,0.912
+chunks-A,lsa-char,lq14,как часто сканируют сеть,L4#1,L4#1 L4#0 L4#2,1,0.877
+chunks-B,lsa-char,lq01,как часто пересматривать права доступа,L1#0,L1#0 L1#1 L4#2,2,0.908
+chunks-B,lsa-char,lq02,какая минимальная длина пароля,L1#2,L1#2 L1#1 L4#0,1,0.888
+chunks-B,lsa-char,lq03,когда блокировать учётную запись уволенного,L1#1,L1#1 L2#0 L2#1,1,0.838
+chunks-B,lsa-char,lq04,чем админские учётные записи отличаются от обычных,L2#0,L2#0 L1#0 L2#1,2,0.897
+chunks-B,lsa-char,lq05,в какие сроки уведомить о утечке персональных данных,L2#1,L2#1 L2#0 L4#0,1,0.860
+chunks-B,lsa-char,lq06,почему заражённый компьютер нельзя выключать,L1#1,L1#1 L1#2 L2#0,3,0.934
+chunks-B,lsa-char,lq07,через сколько дней после инцидента проводится разбор,L2#0,L2#0 L2#1 L1#0,2,0.962
+chunks-B,lsa-char,lq08,сколько хранятся ежедневные бэкапы,L3#0,L3#0 L3#1 L1#0,1,0.865
+chunks-B,lsa-char,lq09,как часто проверяют восстановление из копий,L3#1,L3#1 L3#0 L4#0,1,1.089
+chunks-B,lsa-char,lq10,где хранятся ключи шифрования копий,L3#1,L3#1 L3#0 L1#0,1,2.132
+chunks-B,lsa-char,lq11,за сколько дней нужно устранить критичную уязвимость,L4#1,L4#1 L4#0 L4#2,1,1.627
+chunks-B,lsa-char,lq12,как определяется приоритет уязвимости,L4#0,L4#0 L4#1 L2#1,1,1.019
+chunks-B,lsa-char,lq13,как проверяют обновления перед установкой на боевые серверы,L4#0,L4#0 L4#1 L3#1,2,1.316
+chunks-B,lsa-char,lq14,как часто сканируют сеть,L4#0,L4#0 L2#1 L4#1,1,1.320
+main,st:intfloat/multilingual-e5-small,q01,"что делать, если украли пароль",d01,d01 d12 d06,1,19.021
+main,st:intfloat/multilingual-e5-small,q02,"как проверить, что бэкап работает",d12,d12 d33 d28,8,18.515
+main,st:intfloat/multilingual-e5-small,q03,что происходит с доступом при увольнении,d05,d05 d33 d30,1,20.972
+main,st:intfloat/multilingual-e5-small,q04,требования к длине пароля,d04,d04 d01 d03,1,17.410
+main,st:intfloat/multilingual-e5-small,q05,кнопка для сообщения о фишинге,d06,d06 d33 d01,1,18.756
+main,st:intfloat/multilingual-e5-small,q06,как часто ставить патчи на серверы,d07,d07 d40 d21,1,19.077
+main,st:intfloat/multilingual-e5-small,q07,сколько времени хранить логи,d08,d08 d16 d31,1,17.822
+main,st:intfloat/multilingual-e5-small,q08,как защитить данные при передаче по интернету,d13,d13 d12 d34,1,18.791
+main,st:intfloat/multilingual-e5-small,q09,действия при заражении вирусом,d12,d12 d34 d09,1,17.743
+main,st:intfloat/multilingual-e5-small,q10,как организовать работу из дома,d21,d21 d18 d28,7,16.063
+main,st:intfloat/multilingual-e5-small,q11,двухфакторная аутентификация,d03,d03 d15 d33,1,17.377
+main,st:intfloat/multilingual-e5-small,q12,правило 3-2-1,d10,d10 d04 d25,1,16.032
+main,st:intfloat/multilingual-e5-small,q13,в какой срок реагировать на серьёзный инцидент,d25,d25 d11 d37,1,20.678
+main,st:intfloat/multilingual-e5-small,q14,где хранить ключи API и пароли сервисов,d24,d24 d32 d10,1,19.149
+main,st:intfloat/multilingual-e5-small,q15,потерял рабочий телефон,d37,d37 d05 d28,1,17.289
+main,st:intfloat/multilingual-e5-small,q16,кто может зайти в серверную,d14,d14 d30 d33,1,18.298
+main,st:intfloat/multilingual-e5-small,q17,блокировка неактивных учётных записей,d31,d31 d01 d05,1,18.557
+main,st:intfloat/multilingual-e5-small,q18,уничтожение старых жёстких дисков,d34,d34 d31 d12,1,18.177
+main,st:intfloat/multilingual-e5-small,q19,резервное копирование данных,d10,d10 d32 d27,1,17.225
+chunks-A,st:intfloat/multilingual-e5-small,lq01,как часто пересматривать права доступа,L1#3,L1#3 L4#3 L1#5,1,18.537
+chunks-A,st:intfloat/multilingual-e5-small,lq02,какая минимальная длина пароля,L1#5,L1#5 L3#2 L1#4,1,18.053
+chunks-A,st:intfloat/multilingual-e5-small,lq03,когда блокировать учётную запись уволенного,L1#4,L1#4 L1#2 L2#2,1,18.827
+chunks-A,st:intfloat/multilingual-e5-small,lq04,чем админские учётные записи отличаются от обычных,L1#2,L1#2 L1#3 L3#2,1,18.988
+chunks-A,st:intfloat/multilingual-e5-small,lq05,в какие сроки уведомить о утечке персональных данных,L1#4,L1#4 L2#4 L1#2,2,18.366
+chunks-A,st:intfloat/multilingual-e5-small,lq06,почему заражённый компьютер нельзя выключать,L2#2,L2#2 L3#3 L2#3,1,18.336
+chunks-A,st:intfloat/multilingual-e5-small,lq07,через сколько дней после инцидента проводится разбор,L3#4,L3#4 L2#4 L4#3,2,17.765
+chunks-A,st:intfloat/multilingual-e5-small,lq08,сколько хранятся ежедневные бэкапы,L3#2,L3#2 L3#1 L1#3,1,18.518
+chunks-A,st:intfloat/multilingual-e5-small,lq09,как часто проверяют восстановление из копий,L3#4,L3#4 L3#2 L2#3,9,22.257
+chunks-A,st:intfloat/multilingual-e5-small,lq10,где хранятся ключи шифрования копий,L3#3,L3#3 L3#2 L2#3,1,18.527
+chunks-A,st:intfloat/multilingual-e5-small,lq11,за сколько дней нужно устранить критичную уязвимость,L4#3,L4#3 L4#1 L4#2,1,19.253
+chunks-A,st:intfloat/multilingual-e5-small,lq12,как определяется приоритет уязвимости,L2#2,L2#2 L4#0 L2#1,7,17.213
+chunks-A,st:intfloat/multilingual-e5-small,lq13,как проверяют обновления перед установкой на боевые серверы,L4#4,L4#4 L4#0 L4#5,1,19.037
+chunks-A,st:intfloat/multilingual-e5-small,lq14,как часто сканируют сеть,L4#1,L4#1 L4#3 L1#2,1,17.639
+chunks-B,st:intfloat/multilingual-e5-small,lq01,как часто пересматривать права доступа,L1#1,L1#1 L3#1 L4#1,1,18.537
+chunks-B,st:intfloat/multilingual-e5-small,lq02,какая минимальная длина пароля,L1#2,L1#2 L1#1 L4#1,1,18.993
+chunks-B,st:intfloat/multilingual-e5-small,lq03,когда блокировать учётную запись уволенного,L1#1,L1#1 L2#1 L4#1,1,19.425
+chunks-B,st:intfloat/multilingual-e5-small,lq04,чем админские учётные записи отличаются от обычных,L1#1,L1#1 L1#0 L3#1,2,19.220
+chunks-B,st:intfloat/multilingual-e5-small,lq05,в какие сроки уведомить о утечке персональных данных,L1#1,L1#1 L2#1 L4#1,2,20.016
+chunks-B,st:intfloat/multilingual-e5-small,lq06,почему заражённый компьютер нельзя выключать,L3#1,L3#1 L2#0 L1#2,2,18.906
+chunks-B,st:intfloat/multilingual-e5-small,lq07,через сколько дней после инцидента проводится разбор,L2#1,L2#1 L4#1 L1#1,1,17.981
+chunks-B,st:intfloat/multilingual-e5-small,lq08,сколько хранятся ежедневные бэкапы,L3#0,L3#0 L3#1 L1#1,1,18.743
+chunks-B,st:intfloat/multilingual-e5-small,lq09,как часто проверяют восстановление из копий,L3#1,L3#1 L3#0 L4#1,1,17.847
+chunks-B,st:intfloat/multilingual-e5-small,lq10,где хранятся ключи шифрования копий,L3#1,L3#1 L3#0 L2#1,1,17.407
+chunks-B,st:intfloat/multilingual-e5-small,lq11,за сколько дней нужно устранить критичную уязвимость,L4#1,L4#1 L4#0 L4#2,1,19.511
+chunks-B,st:intfloat/multilingual-e5-small,lq12,как определяется приоритет уязвимости,L4#0,L4#0 L4#1 L2#0,1,17.519
+chunks-B,st:intfloat/multilingual-e5-small,lq13,как проверяют обновления перед установкой на боевые серверы,L4#1,L4#1 L4#0 L1#1,1,19.154
+chunks-B,st:intfloat/multilingual-e5-small,lq14,как часто сканируют сеть,L4#1,L4#1 L4#0 L1#1,2,17.083
+main,st:sentence-transformers/paraphrase-multilingual-MiniLM-L12-v2,q01,"что делать, если украли пароль",d01,d01 d04 d32,1,17.313
+main,st:sentence-transformers/paraphrase-multilingual-MiniLM-L12-v2,q02,"как проверить, что бэкап работает",d02,d02 d26 d35,1,16.827
+main,st:sentence-transformers/paraphrase-multilingual-MiniLM-L12-v2,q03,что происходит с доступом при увольнении,d05,d05 d37 d33,1,17.582
+main,st:sentence-transformers/paraphrase-multilingual-MiniLM-L12-v2,q04,требования к длине пароля,d04,d04 d01 d03,1,17.338
+main,st:sentence-transformers/paraphrase-multilingual-MiniLM-L12-v2,q05,кнопка для сообщения о фишинге,d06,d06 d33 d11,1,17.493
+main,st:sentence-transformers/paraphrase-multilingual-MiniLM-L12-v2,q06,как часто ставить патчи на серверы,d07,d07 d40 d21,1,17.315
+main,st:sentence-transformers/paraphrase-multilingual-MiniLM-L12-v2,q07,сколько времени хранить логи,d31,d31 d16 d30,6,16.828
+main,st:sentence-transformers/paraphrase-multilingual-MiniLM-L12-v2,q08,как защитить данные при передаче по интернету,d13,d13 d24 d12,1,16.253
+main,st:sentence-transformers/paraphrase-multilingual-MiniLM-L12-v2,q09,действия при заражении вирусом,d09,d09 d21 d12,3,16.048
+main,st:sentence-transformers/paraphrase-multilingual-MiniLM-L12-v2,q10,как организовать работу из дома,d18,d18 d37 d23,,15.302
+main,st:sentence-transformers/paraphrase-multilingual-MiniLM-L12-v2,q11,двухфакторная аутентификация,d03,d03 d10 d15,1,15.522
+main,st:sentence-transformers/paraphrase-multilingual-MiniLM-L12-v2,q12,правило 3-2-1,d10,d10 d26 d17,1,15.031
+main,st:sentence-transformers/paraphrase-multilingual-MiniLM-L12-v2,q13,в какой срок реагировать на серьёзный инцидент,d25,d25 d26 d33,1,17.594
+main,st:sentence-transformers/paraphrase-multilingual-MiniLM-L12-v2,q14,где хранить ключи API и пароли сервисов,d24,d24 d32 d03,1,17.654
+main,st:sentence-transformers/paraphrase-multilingual-MiniLM-L12-v2,q15,потерял рабочий телефон,d37,d37 d22 d05,1,15.564
+main,st:sentence-transformers/paraphrase-multilingual-MiniLM-L12-v2,q16,кто может зайти в серверную,d14,d14 d15 d30,1,16.113
+main,st:sentence-transformers/paraphrase-multilingual-MiniLM-L12-v2,q17,блокировка неактивных учётных записей,d31,d31 d05 d01,1,18.010
+main,st:sentence-transformers/paraphrase-multilingual-MiniLM-L12-v2,q18,уничтожение старых жёстких дисков,d34,d34 d10 d12,1,17.112
+main,st:sentence-transformers/paraphrase-multilingual-MiniLM-L12-v2,q19,резервное копирование данных,d10,d10 d02 d27,1,16.191
+chunks-A,st:sentence-transformers/paraphrase-multilingual-MiniLM-L12-v2,lq01,как часто пересматривать права доступа,L1#3,L1#3 L1#1 L1#0,1,16.771
+chunks-A,st:sentence-transformers/paraphrase-multilingual-MiniLM-L12-v2,lq02,какая минимальная длина пароля,L1#5,L1#5 L1#3 L3#3,1,16.878
+chunks-A,st:sentence-transformers/paraphrase-multilingual-MiniLM-L12-v2,lq03,когда блокировать учётную запись уволенного,L1#4,L1#4 L3#4 L2#4,1,18.407
+chunks-A,st:sentence-transformers/paraphrase-multilingual-MiniLM-L12-v2,lq04,чем админские учётные записи отличаются от обычных,L1#2,L1#2 L1#3 L1#4,1,19.211
+chunks-A,st:sentence-transformers/paraphrase-multilingual-MiniLM-L12-v2,lq05,в какие сроки уведомить о утечке персональных данных,L2#4,L2#4 L1#4 L4#3,1,19.099
+chunks-A,st:sentence-transformers/paraphrase-multilingual-MiniLM-L12-v2,lq06,почему заражённый компьютер нельзя выключать,L2#3,L2#3 L4#3 L4#0,6,20.507
+chunks-A,st:sentence-transformers/paraphrase-multilingual-MiniLM-L12-v2,lq07,через сколько дней после инцидента проводится разбор,L2#4,L2#4 L3#4 L1#4,1,19.237
+chunks-A,st:sentence-transformers/paraphrase-multilingual-MiniLM-L12-v2,lq08,сколько хранятся ежедневные бэкапы,L3#1,L3#1 L3#2 L4#1,1,19.348
+chunks-A,st:sentence-transformers/paraphrase-multilingual-MiniLM-L12-v2,lq09,как часто проверяют восстановление из копий,L3#4,L3#4 L3#2 L2#3,5,21.803
+chunks-A,st:sentence-transformers/paraphrase-multilingual-MiniLM-L12-v2,lq10,где хранятся ключи шифрования копий,L3#3,L3#3 L2#3 L1#3,1,20.250
+chunks-A,st:sentence-transformers/paraphrase-multilingual-MiniLM-L12-v2,lq11,за сколько дней нужно устранить критичную уязвимость,L4#3,L4#3 L3#4 L4#2,1,26.330
+chunks-A,st:sentence-transformers/paraphrase-multilingual-MiniLM-L12-v2,lq12,как определяется приоритет уязвимости,L4#0,L4#0 L4#2 L2#2,2,22.973
+chunks-A,st:sentence-transformers/paraphrase-multilingual-MiniLM-L12-v2,lq13,как проверяют обновления перед установкой на боевые серверы,L4#4,L4#4 L4#5 L4#1,1,24.192
+chunks-A,st:sentence-transformers/paraphrase-multilingual-MiniLM-L12-v2,lq14,как часто сканируют сеть,L4#1,L4#1 L4#3 L3#2,1,18.946
+chunks-B,st:sentence-transformers/paraphrase-multilingual-MiniLM-L12-v2,lq01,как часто пересматривать права доступа,L1#1,L1#1 L1#0 L3#0,1,20.262
+chunks-B,st:sentence-transformers/paraphrase-multilingual-MiniLM-L12-v2,lq02,какая минимальная длина пароля,L1#2,L1#2 L1#1 L3#1,1,23.614
+chunks-B,st:sentence-transformers/paraphrase-multilingual-MiniLM-L12-v2,lq03,когда блокировать учётную запись уволенного,L2#1,L2#1 L1#1 L4#1,2,22.759
+chunks-B,st:sentence-transformers/paraphrase-multilingual-MiniLM-L12-v2,lq04,чем админские учётные записи отличаются от обычных,L1#1,L1#1 L2#1 L1#0,3,23.351
+chunks-B,st:sentence-transformers/paraphrase-multilingual-MiniLM-L12-v2,lq05,в какие сроки уведомить о утечке персональных данных,L1#1,L1#1 L4#1 L2#1,3,22.948
+chunks-B,st:sentence-transformers/paraphrase-multilingual-MiniLM-L12-v2,lq06,почему заражённый компьютер нельзя выключать,L4#1,L4#1 L2#1 L4#0,7,27.877
+chunks-B,st:sentence-transformers/paraphrase-multilingual-MiniLM-L12-v2,lq07,через сколько дней после инцидента проводится разбор,L4#1,L4#1 L1#1 L2#1,3,21.949
+chunks-B,st:sentence-transformers/paraphrase-multilingual-MiniLM-L12-v2,lq08,сколько хранятся ежедневные бэкапы,L3#0,L3#0 L1#1 L4#1,1,21.727
+chunks-B,st:sentence-transformers/paraphrase-multilingual-MiniLM-L12-v2,lq09,как часто проверяют восстановление из копий,L3#0,L3#0 L2#1 L3#1,3,22.941
+chunks-B,st:sentence-transformers/paraphrase-multilingual-MiniLM-L12-v2,lq10,где хранятся ключи шифрования копий,L3#1,L3#1 L1#2 L2#1,1,21.788
+chunks-B,st:sentence-transformers/paraphrase-multilingual-MiniLM-L12-v2,lq11,за сколько дней нужно устранить критичную уязвимость,L4#1,L4#1 L4#0 L4#2,1,23.167
+chunks-B,st:sentence-transformers/paraphrase-multilingual-MiniLM-L12-v2,lq12,как определяется приоритет уязвимости,L4#0,L4#0 L4#1 L4#2,1,22.937
+chunks-B,st:sentence-transformers/paraphrase-multilingual-MiniLM-L12-v2,lq13,как проверяют обновления перед установкой на боевые серверы,L4#0,L4#0 L4#2 L1#1,4,24.389
+chunks-B,st:sentence-transformers/paraphrase-multilingual-MiniLM-L12-v2,lq14,как часто сканируют сеть,L4#1,L4#1 L4#0 L1#1,2,25.192
