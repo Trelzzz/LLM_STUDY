@@ -11,13 +11,16 @@
 
 | Папка | Работа | Модели | Отчёт | Код |
 |-------|--------|--------|-------|-----|
-| `lab_01_first_api/` | ЛР № 1. Первое знакомство с LLM через API | phi-4-mini, gemma-3n-e4b | ✅ DOCX/PDF | ✅ |
-| `lab_02_configuration/` | ЛР № 2. Параметры генерации LLM | qwen2.5-vl-3b-instruct | ✅ DOCX/PDF | ✅ |
-| `lab_03_prompt_design/` | ЛР № 3. Проектирование промптов | gemma-3n-e4b | ✅ DOCX/PDF | ✅ |
-| `lab_04_quality_benchmark/` | ЛР № 4. Оценка качества LLM | qwen2.5-vl-3b (A), phi-4-mini (B), gemma-3n-e4b (judge) | ✅ DOCX/PDF | ✅ |
-| `lab_08_rag/` | ЛР № 8. Построение RAG-системы | phi-4-mini + MiniLM | ⏳ после прогона | ✅ |
-| `lab_09_rag_optimization/` | ЛР № 9. Оптимизация RAG: chunk/overlap/top-k/hybrid | MiniLM + TF-IDF | ⏳ после прогона | ✅ |
-| `lab_10_tool_calling/` | ЛР № 10. Tool Calling | phi-4-mini | ⏳ после прогона | ✅ |
+| `lab_01_first_api/` | ЛР № 1. Первое знакомство с LLM через API | `phi-4-mini`, `gemma-3n-e4b` | ✅ DOCX | ✅ |
+| `lab_02_configuration/` | ЛР № 2. Параметры генерации LLM | `qwen2.5-vl-3b-instruct` | ✅ DOCX | ✅ |
+| `lab_03_prompt_design/` | ЛР № 3. Проектирование промптов | `gemma-3n-e4b` | ✅ DOCX | ✅ |
+| `lab_04_quality_benchmark/` | ЛР № 4. Оценка качества LLM | `qwen2.5-vl-3b` (A), `phi-4-mini` (B), `gemma-3n-e4b` (judge) | ✅ DOCX/PDF | ✅ |
+| `lab_05/` | ЛР № 5. Развёртывание и исследование локальной LLM | `phi-4-mini-instruct`, `llama-3.2-3b-instruct` | ✅ DOCX | ✅ |
+| `lab_06/` | ЛР № 6. Сравнение LLM | *(уточнить по материалам ЛР6)* | ✅ DOCX | ✅ |
+| `lab_07-semantic-search/` | ЛР № 7. Эмбеддинги и семантический поиск | *(уточнить по материалам ЛР7)* | ✅ DOCX | ✅ |
+| `lab_08_rag/` | ЛР № 8. Построение RAG-системы | `phi-4-mini` + `MiniLM` | ✅ DOCX | ✅ |
+| `lab_09_rag_optimization/` | ЛР № 9. Оптимизация RAG: chunk/overlap/top-k/hybrid | `MiniLM` + `TF-IDF` | ✅ DOCX | ✅ |
+| `lab_10_tool_calling/` | ЛР № 10. Tool Calling | `phi-4-mini` | ✅ DOCX | ✅ |
 
 ## Аппаратная конфигурация
 
